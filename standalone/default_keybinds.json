@@ -1,0 +1,30 @@
+{
+  "AllTrollers": {
+    "VC3 Mouse": {
+      "P1 Trigger": "WMouse L",
+      "P1 Reload": "WMouse R",
+      "P1 Change": "WMouse M",
+      "P1 Pedal": "Space",
+      "P1 Start": "1",
+      "P1 Coin": "5"
+    }
+  },
+  "AllTrollersAnalog": {
+    "VC3 Mouse": {
+      "P1 Aim X": {
+        "Value": "WMouse X",
+        "Mult": 1,
+        "Deadzone": 0,
+        "ButtonBindPositive": null,
+        "ButtonBindNegative": null
+      },
+      "P1 Aim Y": {
+        "Value": "WMouse Y",
+        "Mult": 1,
+        "Deadzone": 0,
+        "ButtonBindPositive": null,
+        "ButtonBindNegative": null
+      }
+    }
+  }
+}
