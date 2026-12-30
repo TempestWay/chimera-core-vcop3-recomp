@@ -4,3 +4,10 @@ Core experimental do [Virtua Cop 3 Recompiled](https://github.com/KG2G/vcop3-rec
 Não ofereço suporte nem me responsabilizo pelo uso do código.
 
 `<YOUTUBE>`
+
+```text
+-------------------------------------------------------------------------------
+MAME
+-------------------------------------------------------------------------------
+vcop3.zip
+gdx-0003b.chd
